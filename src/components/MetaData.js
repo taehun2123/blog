@@ -1,7 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
 
-const siteUrl = "https://taehun2123.github.io/blog/";
+const siteUrl = "https://kimtaehun.dev/blog/";
 const ogImage = `${siteUrl}devh_icon.png`;
 
 const MetaData = ({ children }) => {
