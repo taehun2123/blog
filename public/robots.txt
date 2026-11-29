@@ -2,4 +2,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://taehun2123.github.io/blog/sitemap.xml
+Sitemap: https://kimtaehun.dev/blog/sitemap.xml
